@@ -1,0 +1,688 @@
+{
+  "139/wPHerc0139-21/D01.1": {
+    "default": {
+      "anchors_kept": 105,
+      "bound": 6.8233916464629125,
+      "observed": 6.8233916464629125,
+      "points": 107
+    },
+    "selective": {
+      "anchors_kept": 107,
+      "bound": 1.9854006328307905,
+      "observed": 1.9854006328307905,
+      "points": 128
+    }
+  },
+  "139/wPHerc0139-30/D01.1": {
+    "default": {
+      "anchors_kept": 98,
+      "bound": 4.758969091990692,
+      "observed": 4.758969091990692,
+      "points": 98
+    },
+    "selective": {
+      "anchors_kept": 98,
+      "bound": 1.9677404768009106,
+      "observed": 1.9677404768009106,
+      "points": 107
+    }
+  },
+  "139/wPHerc0139-30/S01.1": {
+    "default": {
+      "anchors_kept": 96,
+      "bound": 5.575137364405941,
+      "observed": 5.575137364405941,
+      "points": 96
+    },
+    "selective": {
+      "anchors_kept": 96,
+      "bound": 1.9693453355956474,
+      "observed": 1.9693453355956474,
+      "points": 103
+    }
+  },
+  "172/wPHerc0172-00/D01.1": {
+    "default": {
+      "anchors_kept": 95,
+      "bound": 18.663977619760942,
+      "observed": 18.663977619760942,
+      "points": 97
+    },
+    "selective": {
+      "anchors_kept": 192,
+      "bound": 1.876921262480569,
+      "observed": 1.876921262480569,
+      "points": 200
+    }
+  },
+  "172/wPHerc0172-00/S01.1": {
+    "default": {
+      "anchors_kept": 73,
+      "bound": 6.682163805969775,
+      "observed": 6.682163805969775,
+      "points": 73
+    },
+    "selective": {
+      "anchors_kept": 145,
+      "bound": 1.9042443723043283,
+      "observed": 1.9042443723043283,
+      "points": 148
+    }
+  },
+  "172/wPHerc0172-06/D01.1": {
+    "default": {
+      "anchors_kept": 97,
+      "bound": 22.578774385943476,
+      "observed": 22.578774385943476,
+      "points": 97
+    },
+    "selective": {
+      "anchors_kept": 205,
+      "bound": 1.8750285022434503,
+      "observed": 1.8750285022434503,
+      "points": 205
+    }
+  },
+  "172/wPHerc0172-06/S01.1": {
+    "default": {
+      "anchors_kept": 61,
+      "bound": 12.760361427835978,
+      "observed": 12.760361427835978,
+      "points": 61
+    },
+    "selective": {
+      "anchors_kept": 134,
+      "bound": 1.884568644212518,
+      "observed": 1.884568644212518,
+      "points": 134
+    }
+  },
+  "172/wPHerc0172-21/D01.1": {
+    "default": {
+      "anchors_kept": 130,
+      "bound": 18.479427865147755,
+      "observed": 18.479427865147755,
+      "points": 130
+    },
+    "selective": {
+      "anchors_kept": 259,
+      "bound": 1.9868595046428839,
+      "observed": 1.9868595046428839,
+      "points": 268
+    }
+  },
+  "172/wPHerc0172-21/S01.1": {
+    "default": {
+      "anchors_kept": 95,
+      "bound": 11.227008737750731,
+      "observed": 11.227008737750731,
+      "points": 95
+    },
+    "selective": {
+      "anchors_kept": 188,
+      "bound": 1.783320145250923,
+      "observed": 1.783320145250923,
+      "points": 194
+    }
+  },
+  "172/wPHerc0172-30/D01.1": {
+    "default": {
+      "anchors_kept": 115,
+      "bound": 18.514649411628202,
+      "observed": 18.514649411628202,
+      "points": 116
+    },
+    "selective": {
+      "anchors_kept": 230,
+      "bound": 1.9576976083288038,
+      "observed": 1.9576976083288038,
+      "points": 239
+    }
+  },
+  "172/wPHerc0172-42/D01.1": {
+    "default": {
+      "anchors_kept": 98,
+      "bound": 18.359760922967524,
+      "observed": 18.359760922967524,
+      "points": 98
+    },
+    "selective": {
+      "anchors_kept": 194,
+      "bound": 1.881670344490027,
+      "observed": 1.881670344490027,
+      "points": 198
+    }
+  },
+  "172/wPHerc0172-42/S01.1": {
+    "default": {
+      "anchors_kept": 69,
+      "bound": 7.421040286256989,
+      "observed": 7.421040286256989,
+      "points": 69
+    },
+    "selective": {
+      "anchors_kept": 136,
+      "bound": 1.9549132448118804,
+      "observed": 1.9549132448118804,
+      "points": 138
+    }
+  },
+  "172/wPHerc0172-45/D01.1": {
+    "default": {
+      "anchors_kept": 69,
+      "bound": 20.03725594108815,
+      "observed": 20.03725594108815,
+      "points": 69
+    },
+    "selective": {
+      "anchors_kept": 150,
+      "bound": 1.7849220187322146,
+      "observed": 1.7849220187322146,
+      "points": 151
+    }
+  },
+  "samples/w018/D01.1": {
+    "default": {
+      "anchors_kept": 132,
+      "bound": 31.687292231564236,
+      "observed": 31.687292231564236,
+      "points": 255
+    },
+    "selective": {
+      "anchors_kept": 187,
+      "bound": 1.988499753794362,
+      "observed": 1.9793165840121143,
+      "points": 433
+    }
+  },
+  "samples/w018/D02.1": {
+    "default": {
+      "anchors_kept": 130,
+      "bound": 44.08095270198541,
+      "observed": 44.08095270198541,
+      "points": 288
+    },
+    "selective": {
+      "anchors_kept": 204,
+      "bound": 1.9873711562295777,
+      "observed": 1.9828774260354576,
+      "points": 503
+    }
+  },
+  "samples/w018/D03.1": {
+    "default": {
+      "anchors_kept": 145,
+      "bound": 27.55733037942867,
+      "observed": 27.55733037942867,
+      "points": 270
+    },
+    "selective": {
+      "anchors_kept": 197,
+      "bound": 1.9750055958994939,
+      "observed": 1.9750055958994939,
+      "points": 446
+    }
+  },
+  "samples/w018/S01.1": {
+    "default": {
+      "anchors_kept": 127,
+      "bound": 24.58090630907516,
+      "observed": 24.58090630907516,
+      "points": 254
+    },
+    "selective": {
+      "anchors_kept": 186,
+      "bound": 1.9889055238038071,
+      "observed": 1.9889055238038071,
+      "points": 434
+    }
+  },
+  "samples/w018/S02.1": {
+    "default": {
+      "anchors_kept": 128,
+      "bound": 23.24268956070514,
+      "observed": 23.24268956070514,
+      "points": 273
+    },
+    "selective": {
+      "anchors_kept": 204,
+      "bound": 1.987946390055333,
+      "observed": 1.987946390055333,
+      "points": 498
+    }
+  },
+  "samples/w018/S03.1": {
+    "default": {
+      "anchors_kept": 135,
+      "bound": 23.523550178366555,
+      "observed": 23.523550178366555,
+      "points": 248
+    },
+    "selective": {
+      "anchors_kept": 186,
+      "bound": 1.9793698199010021,
+      "observed": 1.9793698199010021,
+      "points": 437
+    }
+  },
+  "samples/w023/D01.1": {
+    "default": {
+      "anchors_kept": 85,
+      "bound": 11.55971354536811,
+      "observed": 11.55971354536811,
+      "points": 143
+    },
+    "selective": {
+      "anchors_kept": 111,
+      "bound": 1.9896226507918564,
+      "observed": 1.9896226507918564,
+      "points": 232
+    }
+  },
+  "samples/w023/D02.1": {
+    "default": {
+      "anchors_kept": 116,
+      "bound": 22.084251739582534,
+      "observed": 22.084251739582534,
+      "points": 218
+    },
+    "selective": {
+      "anchors_kept": 162,
+      "bound": 1.9885060401805619,
+      "observed": 1.9885060401805619,
+      "points": 364
+    }
+  },
+  "samples/w023/D03.1": {
+    "default": {
+      "anchors_kept": 98,
+      "bound": 21.57516506784328,
+      "observed": 21.57516506784328,
+      "points": 219
+    },
+    "selective": {
+      "anchors_kept": 165,
+      "bound": 1.9886150207116189,
+      "observed": 1.9886150207116189,
+      "points": 390
+    }
+  },
+  "samples/w023/S01.1": {
+    "default": {
+      "anchors_kept": 68,
+      "bound": 12.047671617078437,
+      "observed": 12.047671617078437,
+      "points": 118
+    },
+    "selective": {
+      "anchors_kept": 96,
+      "bound": 1.9801631010753333,
+      "observed": 1.9801631010753333,
+      "points": 202
+    }
+  },
+  "samples/w023/S02.1": {
+    "default": {
+      "anchors_kept": 123,
+      "bound": 16.021358194334447,
+      "observed": 16.021358194334447,
+      "points": 211
+    },
+    "selective": {
+      "anchors_kept": 174,
+      "bound": 1.9803663918842322,
+      "observed": 1.9803663918842322,
+      "points": 378
+    }
+  },
+  "samples/w023/S03.1": {
+    "default": {
+      "anchors_kept": 105,
+      "bound": 27.169024356126382,
+      "observed": 27.169024356126382,
+      "points": 199
+    },
+    "selective": {
+      "anchors_kept": 159,
+      "bound": 1.989692955160214,
+      "observed": 1.989692955160214,
+      "points": 356
+    }
+  },
+  "second/w013/D01.1": {
+    "default": {
+      "anchors_kept": 53,
+      "bound": 34.17588717662867,
+      "observed": 34.17588717662867,
+      "points": 149
+    },
+    "selective": {
+      "anchors_kept": 103,
+      "bound": 1.972578719852931,
+      "observed": 1.9684151734793622,
+      "points": 235
+    }
+  },
+  "second/w013/S01.1": {
+    "default": {
+      "anchors_kept": 51,
+      "bound": 20.42651898578176,
+      "observed": 20.42651898578176,
+      "points": 144
+    },
+    "selective": {
+      "anchors_kept": 103,
+      "bound": 1.9854614983300376,
+      "observed": 1.9854614983300376,
+      "points": 227
+    }
+  },
+  "second/w018/D01.1": {
+    "default": {
+      "anchors_kept": 49,
+      "bound": 25.423264492883174,
+      "observed": 25.423264492883174,
+      "points": 162
+    },
+    "selective": {
+      "anchors_kept": 114,
+      "bound": 1.9675511325150703,
+      "observed": 1.9668634697993201,
+      "points": 268
+    }
+  },
+  "second/w018/D02.1": {
+    "default": {
+      "anchors_kept": 62,
+      "bound": 26.95712939815267,
+      "observed": 26.95712939815267,
+      "points": 156
+    },
+    "selective": {
+      "anchors_kept": 115,
+      "bound": 1.9874053392951945,
+      "observed": 1.9874053392951945,
+      "points": 265
+    }
+  },
+  "second/w018/D03.1": {
+    "default": {
+      "anchors_kept": 50,
+      "bound": 37.08465930538183,
+      "observed": 37.08465930538183,
+      "points": 141
+    },
+    "selective": {
+      "anchors_kept": 102,
+      "bound": 1.96036229863531,
+      "observed": 1.96036229863531,
+      "points": 234
+    }
+  },
+  "second/w018/S01.1": {
+    "default": {
+      "anchors_kept": 58,
+      "bound": 23.557821155525932,
+      "observed": 23.557821155525932,
+      "points": 162
+    },
+    "selective": {
+      "anchors_kept": 113,
+      "bound": 1.9053195162229268,
+      "observed": 1.9053195162229268,
+      "points": 251
+    }
+  },
+  "second/w018/S02.1": {
+    "default": {
+      "anchors_kept": 51,
+      "bound": 23.78430014116888,
+      "observed": 23.78430014116888,
+      "points": 153
+    },
+    "selective": {
+      "anchors_kept": 115,
+      "bound": 1.843117189189358,
+      "observed": 1.843117189189358,
+      "points": 275
+    }
+  },
+  "second/w018/S03.1": {
+    "default": {
+      "anchors_kept": 45,
+      "bound": 20.010724556426045,
+      "observed": 20.010724556426045,
+      "points": 147
+    },
+    "selective": {
+      "anchors_kept": 101,
+      "bound": 1.96036229863531,
+      "observed": 1.96036229863531,
+      "points": 234
+    }
+  },
+  "second/w023/D01.1": {
+    "default": {
+      "anchors_kept": 65,
+      "bound": 35.53691647849521,
+      "observed": 35.53691647849521,
+      "points": 190
+    },
+    "selective": {
+      "anchors_kept": 138,
+      "bound": 1.9769359972157274,
+      "observed": 1.9769359972157274,
+      "points": 308
+    }
+  },
+  "second/w023/S01.1": {
+    "default": {
+      "anchors_kept": 68,
+      "bound": 25.83342433034613,
+      "observed": 25.83342433034613,
+      "points": 191
+    },
+    "selective": {
+      "anchors_kept": 138,
+      "bound": 1.9620087976246963,
+      "observed": 1.9620087976246963,
+      "points": 305
+    }
+  },
+  "t2/w018/D01.1": {
+    "default": {
+      "anchors_kept": 91,
+      "bound": 35.28426254994501,
+      "observed": 35.28426254994501,
+      "points": 271
+    },
+    "selective": {
+      "anchors_kept": 191,
+      "bound": 1.9869194332548792,
+      "observed": 1.9869194332548792,
+      "points": 441
+    }
+  },
+  "t2/w018/D02.1": {
+    "default": {
+      "anchors_kept": 90,
+      "bound": 29.82727258070412,
+      "observed": 29.82727258070412,
+      "points": 313
+    },
+    "selective": {
+      "anchors_kept": 206,
+      "bound": 1.9880556044676125,
+      "observed": 1.9862558450892076,
+      "points": 501
+    }
+  },
+  "t2/w018/D03.1": {
+    "default": {
+      "anchors_kept": 82,
+      "bound": 27.34208451505191,
+      "observed": 27.34208451505191,
+      "points": 249
+    },
+    "selective": {
+      "anchors_kept": 166,
+      "bound": 1.9857818623965124,
+      "observed": 1.9857818623965124,
+      "points": 390
+    }
+  },
+  "t2/w018/S01.1": {
+    "default": {
+      "anchors_kept": 92,
+      "bound": 26.536691164418407,
+      "observed": 26.536691164418407,
+      "points": 259
+    },
+    "selective": {
+      "anchors_kept": 187,
+      "bound": 1.974044574269292,
+      "observed": 1.974044574269292,
+      "points": 417
+    }
+  },
+  "t2/w018/S02.1": {
+    "default": {
+      "anchors_kept": 88,
+      "bound": 26.49324357444087,
+      "observed": 26.49324357444087,
+      "points": 294
+    },
+    "selective": {
+      "anchors_kept": 203,
+      "bound": 1.9834674565600963,
+      "observed": 1.9834674565600963,
+      "points": 495
+    }
+  },
+  "t2/w018/S03.1": {
+    "default": {
+      "anchors_kept": 80,
+      "bound": 28.68996664002195,
+      "observed": 28.68996664002195,
+      "points": 245
+    },
+    "selective": {
+      "anchors_kept": 166,
+      "bound": 1.9886009971006342,
+      "observed": 1.9886009971006342,
+      "points": 386
+    }
+  },
+  "t2/w023/D01.1": {
+    "default": {
+      "anchors_kept": 62,
+      "bound": 25.50945420321617,
+      "observed": 25.50945420321617,
+      "points": 165
+    },
+    "selective": {
+      "anchors_kept": 105,
+      "bound": 1.9895746512993975,
+      "observed": 1.9549084536949852,
+      "points": 237
+    }
+  },
+  "t2/w023/D02.1": {
+    "default": {
+      "anchors_kept": 104,
+      "bound": 29.90415769519786,
+      "observed": 29.90415769519786,
+      "points": 269
+    },
+    "selective": {
+      "anchors_kept": 185,
+      "bound": 1.9828773481611608,
+      "observed": 1.9828773481611608,
+      "points": 412
+    }
+  },
+  "t2/w023/D03.1": {
+    "default": {
+      "anchors_kept": 74,
+      "bound": 26.887320805191663,
+      "observed": 26.887320805191663,
+      "points": 217
+    },
+    "selective": {
+      "anchors_kept": 143,
+      "bound": 1.9773816607562482,
+      "observed": 1.9773816607562482,
+      "points": 352
+    }
+  },
+  "t2/w023/S01.1": {
+    "default": {
+      "anchors_kept": 50,
+      "bound": 13.69923702080368,
+      "observed": 13.69923702080368,
+      "points": 129
+    },
+    "selective": {
+      "anchors_kept": 90,
+      "bound": 1.9159979576627313,
+      "observed": 1.9159979576627313,
+      "points": 193
+    }
+  },
+  "t2/w023/S02.1": {
+    "default": {
+      "anchors_kept": 81,
+      "bound": 19.331719328834865,
+      "observed": 19.331719328834865,
+      "points": 227
+    },
+    "selective": {
+      "anchors_kept": 167,
+      "bound": 1.974659275730378,
+      "observed": 1.974659275730378,
+      "points": 383
+    }
+  },
+  "t2/w023/S03.1": {
+    "default": {
+      "anchors_kept": 62,
+      "bound": 23.21096228476674,
+      "observed": 23.21096228476674,
+      "points": 194
+    },
+    "selective": {
+      "anchors_kept": 138,
+      "bound": 1.9887483274121223,
+      "observed": 1.9887483274121223,
+      "points": 322
+    }
+  },
+  "transfer/w116117/D01.1": {
+    "default": {
+      "anchors_kept": 88,
+      "bound": 12.965856357119865,
+      "observed": 12.965856357119865,
+      "points": 161
+    },
+    "selective": {
+      "anchors_kept": 92,
+      "bound": 1.9863210102197604,
+      "observed": 1.972412998385041,
+      "points": 209
+    }
+  },
+  "transfer/w116117/S01.1": {
+    "default": {
+      "anchors_kept": 89,
+      "bound": 7.600854490084755,
+      "observed": 7.600854490084755,
+      "points": 162
+    },
+    "selective": {
+      "anchors_kept": 91,
+      "bound": 1.9855494453914857,
+      "observed": 1.9855494453914857,
+      "points": 202
+    }
+  }
+}

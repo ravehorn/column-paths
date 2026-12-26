@@ -1,0 +1,8 @@
+__pycache__/
+.venv*/
+cache/
+*.vcobj*
+*.patch
+example.review.json
+reviewed.json
+*.pyc

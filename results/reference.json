@@ -1,0 +1,446 @@
+{
+  "w013": {
+    "area": {
+      "n": 52427232,
+      "gap": 4350289,
+      "ink": 856670,
+      "white": 1527709,
+      "unknown": 44902191,
+      "ignored": 790373
+    },
+    "candidates": []
+  },
+  "w018": {
+    "area": {
+      "n": 65843625,
+      "gap": 4196099,
+      "ink": 2747359,
+      "white": 6473718,
+      "unknown": 50076162,
+      "ignored": 2350287
+    },
+    "candidates": [
+      {
+        "anchor": 2960.5,
+        "full": {
+          "dynamic": {
+            "n": 3438,
+            "gap": 3255,
+            "ink": 0,
+            "white": 0,
+            "unknown": 183,
+            "ignored": 0
+          },
+          "straight": {
+            "n": 3366,
+            "gap": 3218,
+            "ink": 0,
+            "white": 0,
+            "unknown": 148,
+            "ignored": 0
+          }
+        },
+        "paired": {
+          "dynamic": {
+            "n": 3366,
+            "gap": 3201,
+            "ink": 0,
+            "white": 0,
+            "unknown": 165,
+            "ignored": 0
+          },
+          "straight": {
+            "n": 3366,
+            "gap": 3218,
+            "ink": 0,
+            "white": 0,
+            "unknown": 148,
+            "ignored": 0
+          },
+          "projection": {
+            "n": 3366,
+            "gap": 3202,
+            "ink": 0,
+            "white": 0,
+            "unknown": 164,
+            "ignored": 0
+          }
+        },
+        "projection_x": 2888.5
+      },
+      {
+        "anchor": 6722.5,
+        "full": {
+          "dynamic": {
+            "n": 3708,
+            "gap": 3469,
+            "ink": 0,
+            "white": 0,
+            "unknown": 239,
+            "ignored": 0
+          },
+          "straight": {
+            "n": 3654,
+            "gap": 3430,
+            "ink": 0,
+            "white": 0,
+            "unknown": 224,
+            "ignored": 0
+          }
+        },
+        "paired": {
+          "dynamic": {
+            "n": 3654,
+            "gap": 3451,
+            "ink": 0,
+            "white": 0,
+            "unknown": 203,
+            "ignored": 0
+          },
+          "straight": {
+            "n": 3654,
+            "gap": 3430,
+            "ink": 0,
+            "white": 0,
+            "unknown": 224,
+            "ignored": 0
+          },
+          "projection": {
+            "n": 3654,
+            "gap": 3451,
+            "ink": 0,
+            "white": 0,
+            "unknown": 203,
+            "ignored": 0
+          }
+        },
+        "projection_x": 6902.5
+      },
+      {
+        "anchor": 10520.5,
+        "full": {
+          "dynamic": {
+            "n": 2988,
+            "gap": 2969,
+            "ink": 0,
+            "white": 0,
+            "unknown": 19,
+            "ignored": 0
+          },
+          "straight": {
+            "n": 2988,
+            "gap": 2966,
+            "ink": 0,
+            "white": 0,
+            "unknown": 22,
+            "ignored": 0
+          }
+        },
+        "paired": {
+          "dynamic": {
+            "n": 2988,
+            "gap": 2969,
+            "ink": 0,
+            "white": 0,
+            "unknown": 19,
+            "ignored": 0
+          },
+          "straight": {
+            "n": 2988,
+            "gap": 2966,
+            "ink": 0,
+            "white": 0,
+            "unknown": 22,
+            "ignored": 0
+          },
+          "projection": {
+            "n": 2988,
+            "gap": 2884,
+            "ink": 0,
+            "white": 0,
+            "unknown": 104,
+            "ignored": 0
+          }
+        },
+        "projection_x": 10754.5
+      }
+    ]
+  },
+  "w023": {
+    "area": {
+      "n": 67841100,
+      "gap": 4220070,
+      "ink": 1845011,
+      "white": 6369600,
+      "unknown": 53401943,
+      "ignored": 2004476
+    },
+    "candidates": [
+      {
+        "anchor": 3536.5,
+        "full": {
+          "dynamic": {
+            "n": 1890,
+            "gap": 1890,
+            "ink": 0,
+            "white": 0,
+            "unknown": 0,
+            "ignored": 0
+          },
+          "straight": {
+            "n": 1620,
+            "gap": 1620,
+            "ink": 0,
+            "white": 0,
+            "unknown": 0,
+            "ignored": 0
+          }
+        },
+        "paired": {
+          "dynamic": {
+            "n": 1620,
+            "gap": 1620,
+            "ink": 0,
+            "white": 0,
+            "unknown": 0,
+            "ignored": 0
+          },
+          "straight": {
+            "n": 1620,
+            "gap": 1620,
+            "ink": 0,
+            "white": 0,
+            "unknown": 0,
+            "ignored": 0
+          },
+          "projection": {
+            "n": 1620,
+            "gap": 1620,
+            "ink": 0,
+            "white": 0,
+            "unknown": 0,
+            "ignored": 0
+          }
+        },
+        "projection_x": 3500.5
+      },
+      {
+        "anchor": 7298.5,
+        "full": {
+          "dynamic": {
+            "n": 3330,
+            "gap": 3200,
+            "ink": 0,
+            "white": 0,
+            "unknown": 130,
+            "ignored": 0
+          },
+          "straight": {
+            "n": 3006,
+            "gap": 3006,
+            "ink": 0,
+            "white": 0,
+            "unknown": 0,
+            "ignored": 0
+          }
+        },
+        "paired": {
+          "dynamic": {
+            "n": 3006,
+            "gap": 3006,
+            "ink": 0,
+            "white": 0,
+            "unknown": 0,
+            "ignored": 0
+          },
+          "straight": {
+            "n": 3006,
+            "gap": 3006,
+            "ink": 0,
+            "white": 0,
+            "unknown": 0,
+            "ignored": 0
+          },
+          "projection": {
+            "n": 3006,
+            "gap": 0,
+            "ink": 0,
+            "white": 0,
+            "unknown": 3006,
+            "ignored": 0
+          }
+        },
+        "projection_x": 7496.5
+      },
+      {
+        "anchor": 11006.5,
+        "full": {
+          "dynamic": {
+            "n": 2574,
+            "gap": 2396,
+            "ink": 0,
+            "white": 0,
+            "unknown": 178,
+            "ignored": 0
+          },
+          "straight": {
+            "n": 2484,
+            "gap": 2320,
+            "ink": 0,
+            "white": 0,
+            "unknown": 164,
+            "ignored": 0
+          }
+        },
+        "paired": {
+          "dynamic": {
+            "n": 2484,
+            "gap": 2324,
+            "ink": 0,
+            "white": 0,
+            "unknown": 160,
+            "ignored": 0
+          },
+          "straight": {
+            "n": 2484,
+            "gap": 2320,
+            "ink": 0,
+            "white": 0,
+            "unknown": 164,
+            "ignored": 0
+          },
+          "projection": {
+            "n": 2484,
+            "gap": 2320,
+            "ink": 0,
+            "white": 0,
+            "unknown": 164,
+            "ignored": 0
+          }
+        },
+        "projection_x": 11006.5
+      }
+    ]
+  },
+  "w028": {
+    "area": {
+      "n": 17973675,
+      "gap": 1354108,
+      "ink": 376244,
+      "white": 564449,
+      "unknown": 15208652,
+      "ignored": 470222
+    },
+    "candidates": []
+  },
+  "w029": {
+    "area": {
+      "n": 18843804,
+      "gap": 830704,
+      "ink": 627356,
+      "white": 736923,
+      "unknown": 15962544,
+      "ignored": 686277
+    },
+    "candidates": []
+  },
+  "w030": {
+    "area": {
+      "n": 18982504,
+      "gap": 31521,
+      "ink": 307519,
+      "white": 691427,
+      "unknown": 17597627,
+      "ignored": 354410
+    },
+    "candidates": []
+  },
+  "w031": {
+    "area": {
+      "n": 19091592,
+      "gap": 0,
+      "ink": 369697,
+      "white": 1154502,
+      "unknown": 17139898,
+      "ignored": 427495
+    },
+    "candidates": []
+  },
+  "w032": {
+    "area": {
+      "n": 19783778,
+      "gap": 0,
+      "ink": 173909,
+      "white": 962759,
+      "unknown": 18413763,
+      "ignored": 233347
+    },
+    "candidates": []
+  },
+  "w033": {
+    "area": {
+      "n": 18049854,
+      "gap": 0,
+      "ink": 144715,
+      "white": 319007,
+      "unknown": 17405496,
+      "ignored": 180636
+    },
+    "candidates": []
+  },
+  "w034": {
+    "area": {
+      "n": 18437301,
+      "gap": 0,
+      "ink": 31044,
+      "white": 117478,
+      "unknown": 18226710,
+      "ignored": 62069
+    },
+    "candidates": []
+  },
+  "w035": {
+    "area": {
+      "n": 18915840,
+      "gap": 1085517,
+      "ink": 40235,
+      "white": 107588,
+      "unknown": 17617119,
+      "ignored": 65381
+    },
+    "candidates": []
+  },
+  "w036": {
+    "area": {
+      "n": 20945148,
+      "gap": 196791,
+      "ink": 63473,
+      "white": 100948,
+      "unknown": 20514585,
+      "ignored": 69351
+    },
+    "candidates": []
+  },
+  "w037": {
+    "area": {
+      "n": 17237818,
+      "gap": 95345,
+      "ink": 64501,
+      "white": 153696,
+      "unknown": 16842440,
+      "ignored": 81836
+    },
+    "candidates": []
+  },
+  "w038": {
+    "area": {
+      "n": 18317028,
+      "gap": 0,
+      "ink": 19315,
+      "white": 54256,
+      "unknown": 18217731,
+      "ignored": 25726
+    },
+    "candidates": []
+  }
+}

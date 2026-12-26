@@ -1,0 +1,786 @@
+{
+  "w018": {
+    "0": {
+      "pairs": [
+        {
+          "P": {
+            "n": 2449,
+            "gap": 716,
+            "ink": 0,
+            "white": 466,
+            "unknown": 1267,
+            "ignored": 0
+          },
+          "S": {
+            "n": 2449,
+            "gap": 2449,
+            "ink": 0,
+            "white": 0,
+            "unknown": 0,
+            "ignored": 0
+          },
+          "D": {
+            "n": 2449,
+            "gap": 2449,
+            "ink": 0,
+            "white": 0,
+            "unknown": 0,
+            "ignored": 0
+          },
+          "pair": [
+            0,
+            0,
+            0
+          ],
+          "delta": {
+            "S": {
+              "gain": 0,
+              "loss": 0
+            },
+            "P": {
+              "gain": 1733,
+              "loss": 0
+            }
+          }
+        },
+        {
+          "P": {
+            "n": 3607,
+            "gap": 2428,
+            "ink": 0,
+            "white": 115,
+            "unknown": 1000,
+            "ignored": 64
+          },
+          "S": {
+            "n": 3607,
+            "gap": 3421,
+            "ink": 0,
+            "white": 0,
+            "unknown": 186,
+            "ignored": 0
+          },
+          "D": {
+            "n": 3607,
+            "gap": 3442,
+            "ink": 0,
+            "white": 0,
+            "unknown": 165,
+            "ignored": 0
+          },
+          "pair": [
+            1,
+            1,
+            1
+          ],
+          "delta": {
+            "S": {
+              "gain": 21,
+              "loss": 0
+            },
+            "P": {
+              "gain": 1014,
+              "loss": 0
+            }
+          }
+        },
+        {
+          "P": {
+            "n": 2871,
+            "gap": 2871,
+            "ink": 0,
+            "white": 0,
+            "unknown": 0,
+            "ignored": 0
+          },
+          "S": {
+            "n": 2871,
+            "gap": 2857,
+            "ink": 0,
+            "white": 0,
+            "unknown": 14,
+            "ignored": 0
+          },
+          "D": {
+            "n": 2871,
+            "gap": 2860,
+            "ink": 0,
+            "white": 0,
+            "unknown": 11,
+            "ignored": 0
+          },
+          "pair": [
+            2,
+            2,
+            2
+          ],
+          "delta": {
+            "S": {
+              "gain": 14,
+              "loss": 11
+            },
+            "P": {
+              "gain": 0,
+              "loss": 11
+            }
+          }
+        }
+      ],
+      "missed_by_us": [],
+      "unmatched_ours": []
+    },
+    "-0.5": {
+      "pairs": [
+        {
+          "P": {
+            "n": 2449,
+            "gap": 719,
+            "ink": 0,
+            "white": 466,
+            "unknown": 1264,
+            "ignored": 0
+          },
+          "S": {
+            "n": 2449,
+            "gap": 2449,
+            "ink": 0,
+            "white": 0,
+            "unknown": 0,
+            "ignored": 0
+          },
+          "D": {
+            "n": 2449,
+            "gap": 2449,
+            "ink": 0,
+            "white": 0,
+            "unknown": 0,
+            "ignored": 0
+          },
+          "pair": [
+            0,
+            0,
+            0
+          ],
+          "delta": {
+            "S": {
+              "gain": 0,
+              "loss": 0
+            },
+            "P": {
+              "gain": 1730,
+              "loss": 0
+            }
+          }
+        },
+        {
+          "P": {
+            "n": 3606,
+            "gap": 2423,
+            "ink": 0,
+            "white": 115,
+            "unknown": 1006,
+            "ignored": 62
+          },
+          "S": {
+            "n": 3606,
+            "gap": 3421,
+            "ink": 0,
+            "white": 0,
+            "unknown": 185,
+            "ignored": 0
+          },
+          "D": {
+            "n": 3606,
+            "gap": 3442,
+            "ink": 0,
+            "white": 0,
+            "unknown": 164,
+            "ignored": 0
+          },
+          "pair": [
+            1,
+            1,
+            1
+          ],
+          "delta": {
+            "S": {
+              "gain": 21,
+              "loss": 0
+            },
+            "P": {
+              "gain": 1019,
+              "loss": 0
+            }
+          }
+        },
+        {
+          "P": {
+            "n": 2871,
+            "gap": 2871,
+            "ink": 0,
+            "white": 0,
+            "unknown": 0,
+            "ignored": 0
+          },
+          "S": {
+            "n": 2871,
+            "gap": 2857,
+            "ink": 0,
+            "white": 0,
+            "unknown": 14,
+            "ignored": 0
+          },
+          "D": {
+            "n": 2871,
+            "gap": 2860,
+            "ink": 0,
+            "white": 0,
+            "unknown": 11,
+            "ignored": 0
+          },
+          "pair": [
+            2,
+            2,
+            2
+          ],
+          "delta": {
+            "S": {
+              "gain": 14,
+              "loss": 11
+            },
+            "P": {
+              "gain": 0,
+              "loss": 11
+            }
+          }
+        }
+      ],
+      "missed_by_us": [],
+      "unmatched_ours": []
+    },
+    "0.5": {
+      "pairs": [
+        {
+          "P": {
+            "n": 2449,
+            "gap": 714,
+            "ink": 0,
+            "white": 465,
+            "unknown": 1270,
+            "ignored": 0
+          },
+          "S": {
+            "n": 2449,
+            "gap": 2449,
+            "ink": 0,
+            "white": 0,
+            "unknown": 0,
+            "ignored": 0
+          },
+          "D": {
+            "n": 2449,
+            "gap": 2449,
+            "ink": 0,
+            "white": 0,
+            "unknown": 0,
+            "ignored": 0
+          },
+          "pair": [
+            0,
+            0,
+            0
+          ],
+          "delta": {
+            "S": {
+              "gain": 0,
+              "loss": 0
+            },
+            "P": {
+              "gain": 1735,
+              "loss": 0
+            }
+          }
+        },
+        {
+          "P": {
+            "n": 3607,
+            "gap": 2432,
+            "ink": 0,
+            "white": 115,
+            "unknown": 996,
+            "ignored": 64
+          },
+          "S": {
+            "n": 3607,
+            "gap": 3421,
+            "ink": 0,
+            "white": 0,
+            "unknown": 186,
+            "ignored": 0
+          },
+          "D": {
+            "n": 3607,
+            "gap": 3442,
+            "ink": 0,
+            "white": 0,
+            "unknown": 165,
+            "ignored": 0
+          },
+          "pair": [
+            1,
+            1,
+            1
+          ],
+          "delta": {
+            "S": {
+              "gain": 21,
+              "loss": 0
+            },
+            "P": {
+              "gain": 1010,
+              "loss": 0
+            }
+          }
+        },
+        {
+          "P": {
+            "n": 2870,
+            "gap": 2870,
+            "ink": 0,
+            "white": 0,
+            "unknown": 0,
+            "ignored": 0
+          },
+          "S": {
+            "n": 2870,
+            "gap": 2856,
+            "ink": 0,
+            "white": 0,
+            "unknown": 14,
+            "ignored": 0
+          },
+          "D": {
+            "n": 2870,
+            "gap": 2859,
+            "ink": 0,
+            "white": 0,
+            "unknown": 11,
+            "ignored": 0
+          },
+          "pair": [
+            2,
+            2,
+            2
+          ],
+          "delta": {
+            "S": {
+              "gain": 14,
+              "loss": 11
+            },
+            "P": {
+              "gain": 0,
+              "loss": 11
+            }
+          }
+        }
+      ],
+      "missed_by_us": [],
+      "unmatched_ours": []
+    }
+  },
+  "w023": {
+    "0": {
+      "pairs": [
+        {
+          "P": {
+            "n": 789,
+            "gap": 789,
+            "ink": 0,
+            "white": 0,
+            "unknown": 0,
+            "ignored": 0
+          },
+          "S": {
+            "n": 789,
+            "gap": 789,
+            "ink": 0,
+            "white": 0,
+            "unknown": 0,
+            "ignored": 0
+          },
+          "D": {
+            "n": 789,
+            "gap": 789,
+            "ink": 0,
+            "white": 0,
+            "unknown": 0,
+            "ignored": 0
+          },
+          "pair": [
+            0,
+            1,
+            0
+          ],
+          "delta": {
+            "S": {
+              "gain": 0,
+              "loss": 0
+            },
+            "P": {
+              "gain": 0,
+              "loss": 0
+            }
+          }
+        },
+        {
+          "P": {
+            "n": 2988,
+            "gap": 2763,
+            "ink": 0,
+            "white": 95,
+            "unknown": 130,
+            "ignored": 0
+          },
+          "S": {
+            "n": 2988,
+            "gap": 2988,
+            "ink": 0,
+            "white": 0,
+            "unknown": 0,
+            "ignored": 0
+          },
+          "D": {
+            "n": 2988,
+            "gap": 2988,
+            "ink": 0,
+            "white": 0,
+            "unknown": 0,
+            "ignored": 0
+          },
+          "pair": [
+            1,
+            2,
+            1
+          ],
+          "delta": {
+            "S": {
+              "gain": 0,
+              "loss": 0
+            },
+            "P": {
+              "gain": 225,
+              "loss": 0
+            }
+          }
+        },
+        {
+          "P": {
+            "n": 1920,
+            "gap": 693,
+            "ink": 0,
+            "white": 391,
+            "unknown": 830,
+            "ignored": 6
+          },
+          "S": {
+            "n": 1920,
+            "gap": 1905,
+            "ink": 0,
+            "white": 0,
+            "unknown": 15,
+            "ignored": 0
+          },
+          "D": {
+            "n": 1920,
+            "gap": 1909,
+            "ink": 0,
+            "white": 0,
+            "unknown": 11,
+            "ignored": 0
+          },
+          "pair": [
+            2,
+            3,
+            2
+          ],
+          "delta": {
+            "S": {
+              "gain": 15,
+              "loss": 11
+            },
+            "P": {
+              "gain": 1227,
+              "loss": 11
+            }
+          }
+        }
+      ],
+      "missed_by_us": [
+        0
+      ],
+      "unmatched_ours": []
+    },
+    "-0.5": {
+      "pairs": [
+        {
+          "P": {
+            "n": 789,
+            "gap": 789,
+            "ink": 0,
+            "white": 0,
+            "unknown": 0,
+            "ignored": 0
+          },
+          "S": {
+            "n": 789,
+            "gap": 789,
+            "ink": 0,
+            "white": 0,
+            "unknown": 0,
+            "ignored": 0
+          },
+          "D": {
+            "n": 789,
+            "gap": 789,
+            "ink": 0,
+            "white": 0,
+            "unknown": 0,
+            "ignored": 0
+          },
+          "pair": [
+            0,
+            1,
+            0
+          ],
+          "delta": {
+            "S": {
+              "gain": 0,
+              "loss": 0
+            },
+            "P": {
+              "gain": 0,
+              "loss": 0
+            }
+          }
+        },
+        {
+          "P": {
+            "n": 2988,
+            "gap": 2767,
+            "ink": 0,
+            "white": 95,
+            "unknown": 126,
+            "ignored": 0
+          },
+          "S": {
+            "n": 2988,
+            "gap": 2988,
+            "ink": 0,
+            "white": 0,
+            "unknown": 0,
+            "ignored": 0
+          },
+          "D": {
+            "n": 2988,
+            "gap": 2988,
+            "ink": 0,
+            "white": 0,
+            "unknown": 0,
+            "ignored": 0
+          },
+          "pair": [
+            1,
+            2,
+            1
+          ],
+          "delta": {
+            "S": {
+              "gain": 0,
+              "loss": 0
+            },
+            "P": {
+              "gain": 221,
+              "loss": 0
+            }
+          }
+        },
+        {
+          "P": {
+            "n": 1919,
+            "gap": 690,
+            "ink": 0,
+            "white": 391,
+            "unknown": 832,
+            "ignored": 6
+          },
+          "S": {
+            "n": 1919,
+            "gap": 1904,
+            "ink": 0,
+            "white": 0,
+            "unknown": 15,
+            "ignored": 0
+          },
+          "D": {
+            "n": 1919,
+            "gap": 1908,
+            "ink": 0,
+            "white": 0,
+            "unknown": 11,
+            "ignored": 0
+          },
+          "pair": [
+            2,
+            3,
+            2
+          ],
+          "delta": {
+            "S": {
+              "gain": 15,
+              "loss": 11
+            },
+            "P": {
+              "gain": 1229,
+              "loss": 11
+            }
+          }
+        }
+      ],
+      "missed_by_us": [
+        0
+      ],
+      "unmatched_ours": []
+    },
+    "0.5": {
+      "pairs": [
+        {
+          "P": {
+            "n": 788,
+            "gap": 788,
+            "ink": 0,
+            "white": 0,
+            "unknown": 0,
+            "ignored": 0
+          },
+          "S": {
+            "n": 788,
+            "gap": 788,
+            "ink": 0,
+            "white": 0,
+            "unknown": 0,
+            "ignored": 0
+          },
+          "D": {
+            "n": 788,
+            "gap": 788,
+            "ink": 0,
+            "white": 0,
+            "unknown": 0,
+            "ignored": 0
+          },
+          "pair": [
+            0,
+            1,
+            0
+          ],
+          "delta": {
+            "S": {
+              "gain": 0,
+              "loss": 0
+            },
+            "P": {
+              "gain": 0,
+              "loss": 0
+            }
+          }
+        },
+        {
+          "P": {
+            "n": 2988,
+            "gap": 2760,
+            "ink": 0,
+            "white": 95,
+            "unknown": 133,
+            "ignored": 0
+          },
+          "S": {
+            "n": 2988,
+            "gap": 2988,
+            "ink": 0,
+            "white": 0,
+            "unknown": 0,
+            "ignored": 0
+          },
+          "D": {
+            "n": 2988,
+            "gap": 2988,
+            "ink": 0,
+            "white": 0,
+            "unknown": 0,
+            "ignored": 0
+          },
+          "pair": [
+            1,
+            2,
+            1
+          ],
+          "delta": {
+            "S": {
+              "gain": 0,
+              "loss": 0
+            },
+            "P": {
+              "gain": 228,
+              "loss": 0
+            }
+          }
+        },
+        {
+          "P": {
+            "n": 1920,
+            "gap": 694,
+            "ink": 0,
+            "white": 390,
+            "unknown": 833,
+            "ignored": 3
+          },
+          "S": {
+            "n": 1920,
+            "gap": 1905,
+            "ink": 0,
+            "white": 0,
+            "unknown": 15,
+            "ignored": 0
+          },
+          "D": {
+            "n": 1920,
+            "gap": 1909,
+            "ink": 0,
+            "white": 0,
+            "unknown": 11,
+            "ignored": 0
+          },
+          "pair": [
+            2,
+            3,
+            2
+          ],
+          "delta": {
+            "S": {
+              "gain": 15,
+              "loss": 11
+            },
+            "P": {
+              "gain": 1226,
+              "loss": 11
+            }
+          }
+        }
+      ],
+      "missed_by_us": [
+        0
+      ],
+      "unmatched_ours": []
+    }
+  }
+}

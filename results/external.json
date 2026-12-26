@@ -1,0 +1,347 @@
+{
+  "projection/w018/0": {
+    "anchor_error": 3.749942721349417e-12,
+    "anchors": 48,
+    "status": "ok",
+    "comparisons": {
+      "input": {
+        "points": 48,
+        "observed": 108.46613327947973,
+        "bound": 108.46613327947973
+      },
+      "adapted": {
+        "points": 275,
+        "observed": 1.9889210174546914,
+        "bound": 1.9889210174546914
+      },
+      "float32": {
+        "points": 275,
+        "observed": 1.9889354570954625,
+        "bound": 1.9889354570954625
+      },
+      "equal": {
+        "points": 275,
+        "observed": 17.87720438386179,
+        "bound": 17.87720438386179
+      },
+      "anchored": {
+        "points": 275,
+        "observed": 12.068899393732064,
+        "bound": 12.068899393732064
+      }
+    }
+  },
+  "projection/w018/1": {
+    "anchor_error": 7.499885442698834e-12,
+    "anchors": 72,
+    "status": "ok",
+    "comparisons": {
+      "input": {
+        "points": 72,
+        "observed": 123.00161778649203,
+        "bound": 123.00161778649203
+      },
+      "adapted": {
+        "points": 415,
+        "observed": 1.9893154562366149,
+        "bound": 1.9893154562366149
+      },
+      "float32": {
+        "points": 415,
+        "observed": 1.989266534576694,
+        "bound": 1.989266534576694
+      },
+      "equal": {
+        "points": 415,
+        "observed": 12.358462739306686,
+        "bound": 12.358462739306686
+      },
+      "anchored": {
+        "points": 415,
+        "observed": 16.283453165772645,
+        "bound": 16.283453165772645
+      }
+    }
+  },
+  "projection/w018/2": {
+    "anchor_error": 7.499885442698834e-12,
+    "anchors": 72,
+    "status": "ok",
+    "comparisons": {
+      "input": {
+        "points": 72,
+        "observed": 123.43066329499784,
+        "bound": 123.43066329499784
+      },
+      "adapted": {
+        "points": 388,
+        "observed": 1.9798530125092564,
+        "bound": 1.9798530125092564
+      },
+      "float32": {
+        "points": 388,
+        "observed": 1.979815374813299,
+        "bound": 1.979815374813299
+      },
+      "equal": {
+        "points": 388,
+        "observed": 11.717207312379255,
+        "bound": 11.717207312379255
+      },
+      "anchored": {
+        "points": 388,
+        "observed": 13.790283538015085,
+        "bound": 13.790283538015085
+      }
+    }
+  },
+  "projection/w023/0": {
+    "anchor_error": 7.290154618149881e-12,
+    "anchors": 60,
+    "status": "ok",
+    "comparisons": {
+      "input": {
+        "points": 60,
+        "observed": 101.54986614365664,
+        "bound": 101.54986614365664
+      },
+      "adapted": {
+        "points": 342,
+        "observed": 1.9853864638658887,
+        "bound": 1.9853864638658887
+      },
+      "float32": {
+        "points": 342,
+        "observed": 1.9855359163720052,
+        "bound": 1.9855359163720052
+      },
+      "equal": {
+        "points": 342,
+        "observed": 11.455514852094998,
+        "bound": 11.455514852094998
+      },
+      "anchored": {
+        "points": 342,
+        "observed": 11.439748115618723,
+        "bound": 11.439748115618723
+      }
+    }
+  },
+  "projection/w023/1": {
+    "anchor_error": 4.092726157978177e-12,
+    "anchors": 36,
+    "status": "ok",
+    "comparisons": {
+      "input": {
+        "points": 36,
+        "observed": 105.18409901509582,
+        "bound": 105.18409901509582
+      },
+      "adapted": {
+        "points": 195,
+        "observed": 1.762441012121583,
+        "bound": 1.762441012121583
+      },
+      "float32": {
+        "points": 195,
+        "observed": 1.7622028073844727,
+        "bound": 1.7622028073844727
+      },
+      "equal": {
+        "points": 195,
+        "observed": 10.024507949602476,
+        "bound": 10.024507949602476
+      },
+      "anchored": {
+        "points": 195,
+        "observed": 10.095730149911944,
+        "bound": 10.095730149911944
+      }
+    }
+  },
+  "projection/w023/2": {
+    "anchor_error": 4.167828315035731e-12,
+    "anchors": 84,
+    "status": "ok",
+    "comparisons": {
+      "input": {
+        "points": 84,
+        "observed": 113.8076509052229,
+        "bound": 113.8076509052229
+      },
+      "adapted": {
+        "points": 462,
+        "observed": 1.9824408941236267,
+        "bound": 1.9824408941236267
+      },
+      "float32": {
+        "points": 462,
+        "observed": 1.982383078476948,
+        "bound": 1.982383078476948
+      },
+      "equal": {
+        "points": 462,
+        "observed": 15.03008465707479,
+        "bound": 15.03008465707479
+      },
+      "anchored": {
+        "points": 462,
+        "observed": 15.74397012546457,
+        "bound": 15.74397012546457
+      }
+    }
+  },
+  "projection/w023/3": {
+    "anchor_error": 4.167828315035731e-12,
+    "anchors": 60,
+    "status": "ok",
+    "comparisons": {
+      "input": {
+        "points": 60,
+        "observed": 123.88668160698158,
+        "bound": 123.88668160698158
+      },
+      "adapted": {
+        "points": 341,
+        "observed": 1.9745653393316418,
+        "bound": 1.9745653393316418
+      },
+      "float32": {
+        "points": 341,
+        "observed": 1.974001018838047,
+        "bound": 1.974001018838047
+      },
+      "equal": {
+        "points": 341,
+        "observed": 15.42010628059387,
+        "bound": 15.42010628059387
+      },
+      "anchored": {
+        "points": 341,
+        "observed": 14.431600317459097,
+        "bound": 14.431600317459097
+      }
+    }
+  },
+  "projection/w029/0": {
+    "anchor_error": 4.092726157978177e-12,
+    "anchors": 60,
+    "status": "ok",
+    "comparisons": {
+      "input": {
+        "points": 60,
+        "observed": 157.42974705989602,
+        "bound": 157.42974705989602
+      },
+      "adapted": {
+        "points": 341,
+        "observed": 1.978408852128735,
+        "bound": 1.978408852128735
+      },
+      "float32": {
+        "points": 341,
+        "observed": 1.978308263676714,
+        "bound": 1.978308263676714
+      },
+      "equal": {
+        "points": 341,
+        "observed": 24.44984161266804,
+        "bound": 24.44984161266804
+      },
+      "anchored": {
+        "points": 341,
+        "observed": 23.497610404834084,
+        "bound": 23.497610404834084
+      }
+    }
+  },
+  "projection/w030/0": {
+    "anchor_error": 7.513659348596004e-12,
+    "anchors": 60,
+    "status": "ok",
+    "comparisons": {
+      "input": {
+        "points": 60,
+        "observed": 109.59589756106877,
+        "bound": 109.59589756106877
+      },
+      "adapted": {
+        "points": 318,
+        "observed": 1.982639432607865,
+        "bound": 1.982639432607865
+      },
+      "float32": {
+        "points": 318,
+        "observed": 1.9827506651035811,
+        "bound": 1.9827506651035811
+      },
+      "equal": {
+        "points": 318,
+        "observed": 22.177984635030743,
+        "bound": 22.177984635030743
+      },
+      "anchored": {
+        "points": 318,
+        "observed": 24.443775823850665,
+        "bound": 24.443775823850665
+      }
+    }
+  },
+  "projection/w031/0": {
+    "anchor_error": null,
+    "anchors": 60,
+    "status": "unmatched"
+  },
+  "projection/w032/0": {
+    "anchor_error": 7.499885442698834e-12,
+    "anchors": 60,
+    "status": "ok",
+    "comparisons": {
+      "input": {
+        "points": 60,
+        "observed": 109.56924927712515,
+        "bound": 109.56924927712515
+      },
+      "adapted": {
+        "points": 336,
+        "observed": 1.9696139090096283,
+        "bound": 1.9986941568985912
+      },
+      "float32": {
+        "points": 336,
+        "observed": 1.9692735459194592,
+        "bound": 1.998224877916323
+      },
+      "equal": {
+        "points": 336,
+        "observed": 17.009975936021444,
+        "bound": 17.009975936021444
+      },
+      "anchored": {
+        "points": 336,
+        "observed": 13.771418684213366,
+        "bound": 13.771418684213366
+      }
+    }
+  },
+  "projection/w034/0": {
+    "anchor_error": null,
+    "anchors": 48,
+    "status": "unmatched"
+  },
+  "projection/w037/0": {
+    "anchor_error": null,
+    "anchors": 48,
+    "status": "unmatched"
+  },
+  "paris/0": {
+    "anchor_error": 0.0010031779858479415,
+    "anchors": 636,
+    "status": "unmatched"
+  },
+  "paris/1": {
+    "anchor_error": 0.0016468078702957937,
+    "anchors": 295,
+    "status": "unmatched"
+  }
+}

@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Review 3D intercolumn gap proposals from open Vesuvius Challenge ink predictions. Inspect CT evidence, compare references and save local review ranges.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="color-scheme" content="light">
+<title>Column Paths · Scroll geometry</title>
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="review.css">
+<script defer src="samples.js"></script>
+<script defer src="review.js"></script>
+</head>
+<body>
+<a href="#content" class="skip">Skip to plots</a>
+<header><div class="shell bar">
+ <a href="#review" class="logotype"><img src="mark.svg" width="36" height="36" alt="">Column Paths</a>
+ <nav aria-label="Views"><a href="#review">Gap review</a><a href="#scans">Two scans</a><a href="#sections">CT sections</a><a href="#results">Evidence</a></nav>
+ <div class="tools"><button id="open" class="quiet">Open local file</button><input id="loadfile" type="file" accept=".json,application/json" hidden><a class="source" href="https://github.com/ravehorn/column-paths">Code <span aria-hidden="true">↗</span></a></div>
+</div></header>
+<main id="content" class="shell">
+ <noscript>Enable JavaScript to view the local quantitative plots. The <a href="https://github.com/ravehorn/column-paths">written report</a> works without it.</noscript>
+ <p id="error" role="alert" hidden></p>
+ <section id="review" aria-labelledby="paperTitle">
+  <div class="mast"><div>
+   <div class="eyebrow" id="paperTag">Scroll study</div><h1 id="paperTitle">Intercolumn gaps</h1>
+   <p id="paperText">Compare candidate paths with layout evidence.</p>
+  </div><label class="picker">Segment and render<select id="paper"></select></label></div>
+  <div class="desk">
+   <div class="surface">
+    <div class="toolbar" role="group" aria-label="Map layers">
+     <label id="layerD"><input id="showD" type="checkbox" checked><i class="d"></i>Dynamic</label>
+     <label id="layerS"><input id="showS" type="checkbox"><i class="s"></i>Straight</label>
+     <label id="layerU" hidden><input id="showU" type="checkbox" checked><i class="d"></i>Supplied</label>
+     <label id="layerP"><input id="showP" type="checkbox" checked><i class="p"></i><span id="otherKey">Published</span></label>
+     <label id="layerG"><input id="showG" type="checkbox" checked><i class="g"></i>Gap labels</label>
+     <button id="zoom" class="darkbtn" aria-pressed="false">Focus</button>
+    </div>
+    <div class="chart"><canvas id="map" role="img" aria-label="Pooled ink densities with line proposals and optional gap labels"></canvas><div class="wait" id="loading">Preparing density grid…</div></div>
+    <div class="plotFoot"><span id="scale"></span><span id="cell"></span></div>
+    <div class="scrub" id="position"><button class="step" id="prev" aria-label="Previous vertex">−</button><input type="range" min="0" max="1" value="0" id="station" aria-label="Vertex along path"><button class="step" id="next" aria-label="Next vertex">+</button><output id="readout" for="station"></output></div>
+   </div>
+   <aside class="card">
+    <div class="cardHead"><h2>Path inspector</h2><span id="level">Native XYZ</span></div>
+    <div id="noPath" hidden><h3>No qualifying path</h3><p id="noPathText"></p><p>Review the render and reference layer. A blank detection does not rule out a column break.</p></div>
+    <div id="inspector">
+     <label>Candidate<select id="choice"></select></label>
+     <div class="metrics"><div><span>3D length</span><strong id="length"></strong></div><div><span>Row support</span><strong id="support"></strong></div></div>
+     <div class="coords"><div class="cardHead"><h3>Position in voxels</h3><label class="mini">Level<select id="units" aria-label="Coordinate level"><option value="0">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option></select></label></div>
+       <dl><dt>X</dt><dd id="px"></dd><dt>Y</dt><dd id="py"></dd><dt>Z</dt><dd id="pz"></dd></dl>
+       <p id="uv"></p>
+     </div>
+     <p id="sensitivity" class="small"></p>
+     <p id="refinement" class="small"></p>
+    </div>
+    <button id="save" class="accent">Save review JSON <span aria-hidden="true">↓</span></button>
+    <p class="fine">Review candidates only. Inspect the continuous sheet in CT before creating a winding constraint.</p>
+   </aside>
+  </div>
+  <div class="reading">
+   <div><h2 id="scoreTitle">Row agreement</h2><p id="scoreHelp"></p></div>
+   <div id="scores"></div>
+  </div>
+  <details id="manual"><summary>How to inspect, trim and export a path</summary>
+   <p>D01.1 identifies the first unbroken part of dynamic path one. Click near a line or step through its vertices. The chart shows binned densities of high ink predictions. The CT tab covers selected stations and five example profiles.</p>
+   <p>Save the candidate packet and verify the whole proposed segment in your own volume. A 2D white band, positive reference label or continuous XYZ trace alone cannot verify that one sheet is followed. Exclude tears and uncertain endpoints.</p>
+   <p>Mark both endpoints with the inspector. The command converts these inclusive, one-based vertex numbers to a zero-based range with the upper limit excluded. Saving the JSON keeps all candidate data. The command selects only the marked interval. Changing the candidate resets the range.</p>
+   <div id="trimming"><div class="trimTools"><button class="quiet" id="startHere">Start here</button><button class="quiet" id="stopHere">End here</button><button class="quiet" id="resetSpan">Full path</button></div><p id="trimRange" aria-live="polite"></p></div>
+   <p>Run the command only after independent verification. The exporter inserts additional vertices to stay within two native voxels of the bilinear mesh. Downstream thinning can lose that guarantee.</p>
+   <pre id="cmd"></pre>
+   <p>For a new study, use <code>extract.py propose</code> on a correctly registered DS8 image, tifxyz mesh and surface Zarr metadata. Open its JSON here. Data stay in the browser. <a href="https://github.com/ravehorn/column-paths#local-workflow">Workflow and example commands ↗</a></p>
+  </details>
+ </section>
+ <section id="scans" aria-labelledby="duoHeading" hidden>
+  <div class="mast"><div><div class="eyebrow" id="duoTag">PHerc. 1667 · matched T2 surfaces</div>
+    <h1 id="duoHeading">One sheet, two scans</h1>
+    <p id="duoIntro">Check the same paths in two ink predictions made from different X-ray acquisitions.</p></div>
+    <label class="picker">Segment<select id="duoPaper"><option value="w023">W023 · Held out</option>
+     <option value="w013">W013 · Transfer from 59 keV</option><option value="w018">W018 · Development</option></select></label></div>
+  <div class="duoPanel" id="duoPanel">
+   <div class="duoControls">
+    <label>Comparison<select id="duoMode"><option value="scans">Two scans</option><option value="methods">Two methods on 78 keV</option></select></label>
+    <label>Path<select id="duoPath"><option value="S">Straight</option><option value="D">Dynamic</option></select></label>
+    <label id="widthControl">Strip half-width<select id="duoWidth"><option value="0.25">0.25 mm</option><option selected value="0.5">0.50 mm</option><option value="1.0">1.00 mm</option></select></label>
+    <label class="toggleLines"><input type="checkbox" id="duoLines" checked>Show paths</label>
+   </div>
+   <div class="pairPlots">
+    <figure><figcaption><span id="capA">78 keV</span><span id="kindA"></span></figcaption><canvas id="duoA" role="img" aria-label="First scan"></canvas></figure>
+    <figure><figcaption><span id="capB">59 keV</span><span id="kindB"></span></figcaption><canvas id="duoB" role="img" aria-label="Second scan"></canvas></figure>
+   </div>
+   <div class="plotFoot"><span id="duoScale"></span><span id="duoLegend"></span></div>
+  </div>
+  <div class="reading">
+   <div><h2 id="duoStatTitle">Bright pixels</h2><p id="duoHelp"></p><button id="reviewPair" class="quiet">Inspect path ↗</button></div>
+   <div class="copy">
+    <table><caption id="duoCaption"></caption><thead id="duoThead"></thead><tbody id="duoData"></tbody></table>
+    <p id="duoTake" aria-live="polite"></p>
+    <p id="duoDetails"></p>
+   </div>
+  </div>
+  <details><summary>How the two acquisitions line up</summary>
+   <p>The grids use the same T2 mesh layout. Moving from the first DS8 image to the second scales each pixel center by 2.399 / 2.258. Correlation is measured on local ink density. We compare that mapping with four alternatives shifted by about 1.88 mm. We never optimize the offset on the test data.</p>
+   <p id="alignValue"></p>
+   <p>Thirteen of 14 segments met the alignment test. W038 had only 1,592 common cells, below the required 2,000. The surface and papyrus are shared. The scanner settings and prediction models differ. Neither model supplies ground truth.</p>
+   <p><a href="https://github.com/ravehorn/column-paths/blob/main/second-volume-plan.md">Full test protocol ↗</a></p>
+  </details>
+ </section>
+ <section id="sections" aria-labelledby="ctTitle" hidden>
+  <div class="mast"><div><div class="eyebrow">Primary render · PHerc. 1667 · W023</div><h1 id="ctTitle">CT cross-sections</h1>
+    <p>Compare proposals at 48 matched heights or <a href="#profiles">follow a path along the sheet ↓</a></p></div>
+    <label class="picker">Region<select id="ctSite"></select></label>
+  </div>
+  <div class="desk">
+   <div class="surface">
+    <div class="toolbar"><label><input type="checkbox" id="markers" checked>Show positions</label>
+    <span><i class="d"></i>Dynamic</span><span><i class="s"></i>Straight</span><span class="push" id="ctZ"></span></div>
+    <div class="chart"><canvas id="cross" role="img" aria-label="XY density chart at the two matched CT positions"></canvas></div>
+    <div class="plotFoot"><span>100 µm · level 2</span><span>32 intensity bins · linear Z interpolation</span></div>
+    <div class="scrub"><button id="ctPrev" class="step" aria-label="Previous CT station">−</button><input type="range" min="0" max="7" value="0" id="ctIndex" aria-label="CT station"><button id="ctNext" class="step" aria-label="Next CT station">+</button><output id="ctCount" for="ctIndex"></output></div>
+   </div>
+   <aside class="card"><div class="cardHead"><h2>Shared height</h2><span>XY plane</span></div>
+    <div class="distance"><span>Distance between markers</span><strong id="separation"></strong></div>
+    <table class="tabnums"><caption>Level 2 coordinates</caption><thead><tr><th scope="col">Path</th><th scope="col">X</th><th scope="col">Y</th></tr></thead><tbody id="ctTable"></tbody></table>
+    <p id="ctComment" class="small"></p>
+    <a class="quiet jump" href="#review" id="ctJump">Open this primary path <span aria-hidden="true">↗</span></a>
+    <p class="fine">The CT samples use the untagged mesh. Reference labels use T2. Their image coordinates differ.</p>
+   </aside>
+  </div>
+  <div class="reading"><div><h2>What this tests</h2><p>Primary volume 20251217075048. Each XY cell spans 9.596 µm.</p></div><div class="copy">
+    <p>Each proposed line was resampled at the same eight Z heights in two slabs. The charts use the original volume, sampled at the common height and grouped into 32 gray levels. An amber circle and a blue square distinguish the two paths. At 17 of the 48 stations they coincide.</p>
+    <p>Local CT normal error changed by only 0.095% versus the straight path. A separate tangency result depended strongly on how the lines were sampled. These views support inspection at specific stations. They cannot rule out a jump between samples.</p>
+    <a href="#results">Read the comparisons →</a>
+   </div></div>
+  <div id="profiles" tabindex="-1">
+   <div class="mast"><div><div class="eyebrow">Along the path · PHerc. 1667 · T2 mesh</div>
+    <h2>Between the vertices</h2>
+    <p>Follow the straight chords between sampled points. Watch where they leave the mesh.</p></div>
+    <label class="picker">Profile<select id="cutPaper"></select></label>
+   </div>
+   <div class="surface" id="cutPanel">
+    <div class="toolbar">
+     <label><input type="checkbox" id="through" checked><i class="s"></i>Chord</label>
+     <label><input type="checkbox" id="follow" checked><i class="d"></i>Refined chord</label>
+     <label><input type="checkbox" id="target"><i class="g"></i>Mesh</label>
+     <span id="cutSpan" class="push"></span>
+    </div>
+    <div class="chart"><canvas id="cut" role="img" aria-label="CT intensity profile through the sampled path"></canvas></div>
+    <div class="plotFoot"><span id="cutBounds"></span><span id="cutGap"></span></div>
+    <div id="ribbon"><canvas id="cutError" role="img" aria-label="Distance from the bilinear mesh at each path position"></canvas></div>
+    <div class="scrub"><button id="cutPrev" class="step" aria-label="Previous profile sample">−</button><input type="range" min="0" max="1" value="0" id="cutIndex" aria-label="Arc length along the original chords"><button id="cutNext" class="step" aria-label="Next profile sample">+</button><output id="cutCount" for="cutIndex"></output></div>
+   </div>
+   <div class="cutActions"><button id="cutWorst" class="quiet">Largest sampled error</button><button id="cutJump" class="quiet">Inspect nearest vertex ↗</button></div>
+   <div class="reading"><div><h2 id="cutTitle">Chord error</h2><p id="cutNote"></p></div>
+    <div class="copy"><p id="cutText"></p><p>Blue marks the original chord. Amber tracks the refined path projected onto the local normal. Switch on the mesh to compare. Short marks along the top show original vertices. The lower chart measures full 3D distance to the mesh before and after subdivision. Click a peak or use the slider to inspect it.</p>
+    <p>Each column samples CT intensity along a normal through the original chord, ±40 level-2 voxels, in 32 bins. The layers can curve out of this view. The geometry check measures fidelity to a mesh. A continuous trace can still follow the wrong sheet.</p>
+    <a href="#results">See the full test →</a></div>
+   </div>
+  </div>
+ </section>
+ <section id="results" aria-labelledby="rTitle" hidden>
+  <div class="mast"><div><div class="eyebrow">Reference agreement · held-out segment</div><h1 id="rTitle">Where the evidence helps</h1>
+    <p>On W023, choosing a well-supported blank band mattered more than allowing it to bend.</p></div>
+    <button id="openW23" class="quiet">Inspect W023 ↗</button></div>
+  <div class="paper">
+   <div><h2>5,697 matched rows</h2><p>The three methods share the same vertical spans here. Each bar counts rows where the predicted center lands in a published gap region. Rows along a line are correlated.</p></div>
+   <div class="bars"><div><span>Published projection</span><b>4,245</b></div><meter value="4245" max="5697" aria-label="Published projection"></meter>
+   <div><span>Straight with flank checks</span><b>5,682</b></div><meter value="5682" max="5697" aria-label="Straight"></meter>
+   <div><span>Dynamic with flank checks</span><b>5,686</b></div><meter value="5686" max="5697" aria-label="Dynamic"></meter></div>
+  </div>
+  <div class="reading"><div><h2>Scope and misses</h2><p>14 T2 label maps · 1 development segment · 13 held out</p></div><div class="copy">
+   <p>Across the 13 held out, dynamic paths hit 7,450 labeled gap rows out of 7,740 sampled. The other 290 rows were unknown. The external method hit 6,810 out of 29,497, including paths in more regions. These totals use integer row centers between the first and last vertices of each path.</p>
+   <p>The dynamic method detected only W023 among eight held-out segments with gap labels. It abstained on all five that lacked gap labels. W018 was used to develop the method. Labels are derived from the same renders and provide weak evidence of layout, independent of the code but not the input.</p>
+   <p>The comparison to the published method was added after the initial experiment. It uses its pinned 2D gap detector, standard filtering and the nominal 19.192 µm image pitch. The detector’s own evidence score is not a probability.</p>
+  </div></div>
+  <div class="reading"><div><h2>Another acquisition</h2><p>59 keV · 2,859 of 5,697 common rows</p></div><div class="copy">
+   <p>On W023, fewer pixels looked like ink in strips along our paths on a second image. Bright pixels averaged 6.51% for the published projection, 4.31% for straight paths and 4.59% for dynamic paths. We used a half-width of 0.50 mm. The three methods nearly tied at 1 mm.</p>
+   <p>We excluded 2,838 rows because one or more strips lacked support. On W013, which the first run missed, the second image supplied one additional candidate. Its transferred path lands inside the first image’s gap labels on 1,656 of 1,824 rows. All other rows were unknown.</p>
+   <a href="#scans">Compare both images →</a>
+  </div></div>
+  <div class="reading"><div><h2>Between vertices</h2><p>49 candidate paths · four scrolls · 7,437 original vertices</p></div><div class="copy">
+   <p>On 47 paths the original chords diverge from their bilinear mesh by more than two native voxels. The largest error seen at cell boundaries or midpoints is 40.60 voxels. This test includes related traces of the same regions.</p>
+   <p>Keeping all original anchors, the algorithm bounds the deviation by two voxels along every edge. Compacting the subdivision reduces 29,517 points to 14,428. A separate interpolator checked 460,177 positions and found no violation. Two voxels equal 4.798 µm on PHerc. 1667.</p>
+   <p>With the same number of points, equal spacing along the image curve passes on just one path. Distributing extra points evenly within the longest intervals and keeping all anchors passes on two. The adaptive paths pass on all 49 after float32 conversion.</p>
+   <p>In a CPU test at fit level 2, Villa’s default spacing kept 8,652 of the 14,428 points. All 49 chains exceeded the limit again. A selective patch preserved the 49 example chains while leaving their unselected twins unchanged. No model was trained. A denser chain changes the sampling of a loss.</p>
+   <a href="#profiles">Trace the difference in CT →</a>
+  </div></div>
+  <div class="reading"><div><h2>Geometric limits</h2><p>Direct tests of what the proposed lines contribute.</p></div><div class="copy">
+   <p>In six W023 regions, replacing the straight candidate with a dynamic one reduced the average regional error on held-out vertical CT fiber traces by 0.41%. The threshold was 5%. With some vertical traces available for fitting, the difference vanished.</p>
+   <p>All 132 matched neighboring pairs in a separate regional check retained at least half the projected separation at the same height. The labels were at least 0.675 mm from the paths. The much smaller cross-height check flagged one of seven comparisons for each proposed arm.</p>
+   <p>Transfer to Paris 4 recovered one of two previously proposed gaps. Compared with 640 historical prediction rays, its directional agreement was slightly worse than the earlier path. Tests on PHerc. 139 and 172 produced eight more paths on 31 sampled segments without matching labels. No claim of better unrolling, newly identified writing or a verified winding follows.</p>
+  </div></div>
+  <div class="reading"><div><h2>Reproduce the study</h2><p>AI-assisted research by @ravehorn.</p></div><div class="copy"><p>Read the <a href="https://github.com/ravehorn/column-paths">source and protocols</a> and the <a href="https://github.com/ravehorn/column-paths/blob/main/SOURCES.md">full data credits</a>. Layout maps by nerln. Baselines by kimdooo-a and stantheman0128. Fiber and axis data by SharpMeow. Crossings and CT data from the Vesuvius Challenge.</p></div></div>
+ </section>
+ <div role="status" id="notice"></div>
+</main>
+<footer><div class="shell"><span>Data plots adapted from <a href="https://scrollprize.org/data">Angelotti et al. · Vesuvius Challenge</a> and <a href="https://github.com/nerln/pherc1667-letters">nerln</a>. <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>.</span><a href="#results">Method and credits ↗</a></div></footer>
+</body></html>
